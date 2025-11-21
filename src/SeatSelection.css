@@ -1,0 +1,62 @@
+.seat-selection-container {
+  text-align: center;
+  padding: 20px;
+  font-family: "Poppins", sans-serif;
+}
+
+.seat-grid {
+  display: grid;
+  grid-template-columns: repeat(8, 40px);
+  gap: 10px;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.seat {
+  width: 40px;
+  height: 40px;
+  background: #e0e0e0;
+  color: black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  border-radius: 8px;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.seat:hover {
+  background: #ccc;
+}
+
+.seat.selected {
+  background: #4caf50;
+  color: white;
+}
+
+.seat.booked {
+  background: #f44336;
+  color: white;
+  cursor: not-allowed;
+}
+
+.summary {
+  margin-top: 20px;
+  font-size: 16px;
+}
+
+.proceed-btn {
+  margin-top: 10px;
+  background: #1976d2;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.proceed-btn:hover {
+  background: #0d47a1;
+}

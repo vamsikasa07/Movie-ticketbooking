@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Movie-ticketbooking/static/css/main.3851d270.css",
+    "main.js": "/Movie-ticketbooking/static/js/main.dee976f0.js",
+    "static/js/453.09d7b766.chunk.js": "/Movie-ticketbooking/static/js/453.09d7b766.chunk.js",
+    "index.html": "/Movie-ticketbooking/index.html",
+    "main.3851d270.css.map": "/Movie-ticketbooking/static/css/main.3851d270.css.map",
+    "main.dee976f0.js.map": "/Movie-ticketbooking/static/js/main.dee976f0.js.map",
+    "453.09d7b766.chunk.js.map": "/Movie-ticketbooking/static/js/453.09d7b766.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.3851d270.css",
+    "static/js/main.dee976f0.js"
+  ]
+}
